@@ -1,0 +1,14 @@
+[
+  {
+    "Testname": "Valid Login",
+    "email": "pavanol@xyz.com",
+    "password": "test@123",
+    "Expected": "success"
+  },
+  {
+    "Testname": "Invalid login",
+    "email": "abc@xyz.com",
+    "password": "test321",
+    "Expected": "failure"
+  }
+]
