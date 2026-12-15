@@ -22,7 +22,7 @@ export default defineConfig({
     trace: 'on-first-retry', //Collect trace when retrying a failed test
     screenshot: 'only-on-failure', // Capture screenshot only on test failure
     video: 'retain-on-failure', // Record video only on test failure
-    headless: false, // Run tests in headless mode for CI, set to false for local debugging
+    headless: process.env.CI ? true : false, // Run headless in CI and headed locally
     viewport: { width: 1280, height: 720 }, // Set default viewport size for consistency
     ignoreHTTPSErrors: true, // Ignore SSL errors if necessary
     permissions: ['geolocation'], // Set necessary permissions for geolocation-based tests
@@ -34,7 +34,6 @@ export default defineConfig({
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
     },
-    /*
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
@@ -42,7 +41,7 @@ export default defineConfig({
     {
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
-    } */
+    },
   ],
   
   /* Run your local dev server before starting the tests */
