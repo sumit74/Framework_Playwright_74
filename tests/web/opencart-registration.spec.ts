@@ -1,7 +1,7 @@
 /**
  * Test Case: Successful customer registration in the OpenCart frontend
  *
- * Tags: @master @sanity @regression @end-to-end
+ * Tags: @master @sanity @regression @e2e @end-to-end
  *
  * Steps:
  * 1) Open the application and navigate to My Account -> Register
@@ -14,7 +14,7 @@
 import { test, expect } from '../../fixtures/pageFixtures';
 import { RandomDataUtil } from '../../utils/dataGenerator';
 
-test('Customer registration completes successfully @master @sanity @regression @end-to-end', async ({ homePage, accountSuccessPage }) => {
+test('Customer registration completes successfully @master @sanity @regression @e2e @end-to-end', async ({ homePage, accountSuccessPage }) => {
 
     const registrationData = RandomDataUtil.generateRegistrationData();
 
