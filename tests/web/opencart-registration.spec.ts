@@ -47,3 +47,7 @@ test('Customer registration completes successfully @master @sanity @regression @
 
     console.log('✅ ✔️ Customer registration completed successfully!');
 });
+
+test('Hello world @sanity', async ({ homePage }) => {
+    console.log('Hello world test');
+});
