@@ -1,7 +1,7 @@
 import { test as base } from '@playwright/test';    //Imports Playwright's standard test function and renames it base (as base).
 import dotenv from 'dotenv';  //dotenv is a zero-dependency Node.js/JavaScript package that loads environment variables from a local .env file into dotenv file.
-import { HomePage } from '../pages/HomePage';
-import { RegisterPage } from '../pages/RegisterPage';
+import { HomePage } from '../pages/HomePage'; // Imports the HomePage class from the pages directory. This class encapsulates interactions with the home page of the application. 
+import { RegisterPage } from '../pages/RegisterPage'; // Imports the RegisterPage class from the pages directory. This class encapsulates interactions with the registration page of the application.
 import { AccountSuccessPage } from '../pages/AccountSuccessPage';
 import { AccountPage } from '../pages/AccountPage';
 
