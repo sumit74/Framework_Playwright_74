@@ -49,5 +49,5 @@ test('Customer registration completes successfully @master @sanity @regression @
 });
 
 test('Hello world @sanity', async ({ homePage }) => {
-    console.log('Hello world test');
+    console.log('Helloooooooooooooooooo world test');
 });
