@@ -42,6 +42,11 @@ jobs:
     timeout-minutes: 60
     runs-on: windows-latest
 
+    env:
+      WEB_APP_URL: ${{ vars.WEB_APP_URL }}
+      APP_EMAIL: ${{ secrets.APP_EMAIL }}
+      APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+
     steps:
       - name: 📥 Checkout Repository
         uses: actions/checkout@v5
